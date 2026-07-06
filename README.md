@@ -2,7 +2,7 @@
 
 ## Estudiante
 
-**Nombre**: Kelly Daniela Tanguila Huatatoca
+**Nombre:** Kelly Daniela Tanguila Huatatoca
 
 ---
 
